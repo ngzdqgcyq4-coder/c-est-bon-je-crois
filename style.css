@@ -1,0 +1,87 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family:"popins",arial,sans-serif;
+    background-color: #f9fafc;
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    color:#2c3e50;
+}
+.container{
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid #2ecc71;
+}
+.container h1{
+text-align: center;
+color:#0078ff;
+margin: bottom 30px;
+font-size: 24px;
+}
+.form-group{
+    margin-bottom: 20px;
+}
+.form-group label{
+display: block;
+margin-bottom: 6px;
+font-weight: 600;
+font-size: 14px;
+color: #34495e;
+}
+input[type="text"]
+input[type="email"]
+input[type="tel"]
+input[type="password"]{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #d0d7e1;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #fcfdff;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3;
+}
+input:focus{
+    border-color: #0078ff;
+    box-shadow: 0 0 8px, rgba(0, 120, 255, 0.2);
+}
+input[type="checkbox"]{
+    margin-right: 8px;
+}
+button.btn{
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(90deg, #0078ff, #2ecc71);
+    transition: transform 0.2s, background 0.32;
+}
+button.btn:hover{
+    transform: scale(1.03);
+    background: linear-gradient(90deg, #2ecc71, #0078ff);
+}
+.form-group a{
+    color: #0078ff;
+    text-decoration: none;
+}
+.form-group a:hover{
+    text-decoration: underline;
+}
+@media(max-width:400px){
+    .container{
+        padding: 30px 20px;
+    }
+}
